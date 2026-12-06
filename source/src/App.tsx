@@ -143,7 +143,7 @@ export function App() {
 
         <figure className="k-band" aria-hidden="true">
           <img src={stone} alt="" width={1600} height={1600} loading="lazy" decoding="async" />
-          <figcaption>خلفية حجرية، من ويكيميديا كومنز (CC0)</figcaption>
+          <figcaption>جدار حجري، من ويكيميديا كومنز (CC0)</figcaption>
         </figure>
 
         <section className="k-sec" id="visit">
