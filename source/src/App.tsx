@@ -1,6 +1,7 @@
 import React from 'react';
 import logo from './assets/logo.png';
 import implant from './assets/implant.jpg';
+import stone from './assets/stone.jpg';
 
 const WA = 'https://wa.me/201023749765?text=' + encodeURIComponent('أريد حجز ميعاد في عيادات كادي');
 const TEL1 = 'tel:+201023749765';
@@ -139,6 +140,11 @@ export function App() {
             ))}
           </ul>
         </section>
+
+        <figure className="k-band" aria-hidden="true">
+          <img src={stone} alt="" width={1600} height={1600} loading="lazy" decoding="async" />
+          <figcaption>خلفية حجرية، من ويكيميديا كومنز (CC0)</figcaption>
+        </figure>
 
         <section className="k-sec" id="visit">
           <p className="k-num" data-reveal>٠٣</p>
