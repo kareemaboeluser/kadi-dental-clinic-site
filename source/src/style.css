@@ -123,3 +123,8 @@
   .k-sec::before{transform:translateX(50%) scaleX(1)}
   .k-btn:hover{transform:none}
 }
+
+.k-top-logo{height:34px;width:auto;mix-blend-mode:multiply;display:block}
+.k-fig{margin:clamp(30px,5vw,56px) 0 0;max-width:560px;padding:clamp(8px,1.2vw,14px);background:#fff;border:1px solid var(--rule-2,rgba(20,26,23,.08))}
+.k-fig img{display:block;width:100%;height:auto}
+.k-fig figcaption{padding:10px 2px 2px;font-size:11.5px;color:var(--ink-3);letter-spacing:.03em}
