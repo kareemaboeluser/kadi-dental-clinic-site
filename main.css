@@ -4,3 +4,5 @@
 .k-top-t{letter-spacing:normal!important}
 .k-num{letter-spacing:normal!important}
 .k-cap{letter-spacing:normal!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+i, figcaption{letter-spacing:normal!important}
